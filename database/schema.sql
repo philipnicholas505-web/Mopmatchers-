@@ -29,12 +29,19 @@ CREATE TABLE provider_profiles (
   service_area_postal_codes text[] NOT NULL DEFAULT '{}',
   status text NOT NULL DEFAULT 'draft'
     CHECK (status IN ('draft', 'pending_review', 'active', 'paused', 'suspended')),
-  verification_level text NOT NULL DEFAULT 'standard'
-    CHECK (verification_level IN ('standard', 'elite', 'premier')),
   identity_verified_at timestamptz,
   background_check_passed_at timestamptz,
   created_at timestamptz NOT NULL DEFAULT now(),
   updated_at timestamptz NOT NULL DEFAULT now()
+);
+
+CREATE TABLE provider_recognition (
+  id uuid PRIMARY KEY DEFAULT gen_random_uuid(),
+  provider_id uuid NOT NULL REFERENCES provider_profiles(id) ON DELETE CASCADE,
+  recognition_type text NOT NULL CHECK (recognition_type IN ('standard', 'elite', 'premier')),
+  granted_at timestamptz NOT NULL DEFAULT now(),
+  revoked_at timestamptz,
+  evidence jsonb NOT NULL DEFAULT '{}'::jsonb
 );
 
 CREATE TABLE provider_credentials (
