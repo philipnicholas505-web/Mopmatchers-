@@ -1,0 +1,40 @@
+name: Restore MopMatch websites
+
+on:
+  push:
+    branches:
+      - repair/restore-mopmatch-websites
+
+permissions:
+  contents: write
+
+jobs:
+  restore-sites:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repair branch
+        uses: actions/checkout@v4
+        with:
+          ref: repair/restore-mopmatch-websites
+      - name: Extract website files
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/mopmatcher-site
+          unzip -q MopMatcher-premium-redesign.zip -d /tmp/mopmatcher-site
+          source_dir=/tmp/mopmatcher-site/MopMatcher-premium-redesign
+          test -s "$source_dir/customer/index.html"
+          test -s "$source_dir/customer/shared/styles.css"
+          test -s "$source_dir/provider/index.html"
+          test -s "$source_dir/provider/shared/styles.css"
+          mkdir -p shared provider/shared
+          cp "$source_dir/customer/index.html" ./index.html
+          cp "$source_dir/customer/shared/styles.css" ./shared/styles.css
+          cp "$source_dir/provider/index.html" ./provider/index.html
+          cp "$source_dir/provider/shared/styles.css" ./provider/shared/styles.css
+      - name: Commit restored website files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html shared/styles.css provider/index.html provider/shared/styles.css
+          git commit -m "Restore MopMatch customer and MopMatchers provider sites" || echo "No changes to commit"
+          git push origin HEAD:repair/restore-mopmatch-websites
