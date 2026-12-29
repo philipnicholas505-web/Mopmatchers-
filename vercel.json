@@ -1,4 +1,0 @@
-{
-  "buildCommand": "mkdir -p public/shared public/provider/shared && unzip -oq MopMatcher-premium-redesign.zip -d /tmp/mopmatcher-site && cp /tmp/mopmatcher-site/MopMatcher-premium-redesign/customer/index.html public/index.html && cp /tmp/mopmatcher-site/MopMatcher-premium-redesign/customer/shared/styles.css public/shared/styles.css && cp /tmp/mopmatcher-site/MopMatcher-premium-redesign/provider/index.html public/provider/index.html && cp /tmp/mopmatcher-site/MopMatcher-premium-redesign/provider/shared/styles.css public/provider/shared/styles.css",
-  "outputDirectory": "public"
-}
