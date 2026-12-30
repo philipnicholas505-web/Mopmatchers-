@@ -1,0 +1,14 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "has": [{ "type": "host", "value": "mopmatchers.com" }],
+      "destination": "/provider-signup.html"
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "host", "value": "www.mopmatchers.com" }],
+      "destination": "/provider-signup.html"
+    }
+  ]
+}
