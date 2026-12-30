@@ -3,12 +3,22 @@
     {
       "source": "/",
       "has": [{ "type": "host", "value": "mopmatchers.com" }],
-      "destination": "/provider-signup.html"
+      "destination": "/provider/index.html"
     },
     {
       "source": "/",
       "has": [{ "type": "host", "value": "www.mopmatchers.com" }],
-      "destination": "/provider-signup.html"
+      "destination": "/provider/index.html"
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "host", "value": "mopmatch.com" }],
+      "destination": "/index.html"
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "host", "value": "www.mopmatch.com" }],
+      "destination": "/index.html"
     }
   ]
 }
