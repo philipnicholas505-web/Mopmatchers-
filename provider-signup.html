@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102b3a">
+<title>Become a Cleaning Provider | MopMatchers</title>
+<link rel="stylesheet" href="shared/styles.css">
+<style>
+:root{--navy:#102b3a;--teal:#138c80;--ink:#18313b;--muted:#728188;--line:#e3ebe7;--paper:#f5f8f6}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',Arial,sans-serif}.shell{max-width:980px;margin:auto;padding:28px 22px 60px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:32px}.brand{font:800 22px Manrope,Arial;color:var(--navy);text-decoration:none}.brand em{color:var(--teal);font-style:normal}.top a:last-child{color:var(--teal);font-weight:800;font-size:13px;text-decoration:none}.hero{margin-bottom:25px}.eyebrow{font-size:10px;letter-spacing:1.7px;font-weight:800;color:var(--teal)}h1{font:800 clamp(28px,5vw,40px) Manrope,Arial;letter-spacing:-1.4px;color:var(--navy);margin:9px 0}.hero p{color:var(--muted);font-size:14px;line-height:1.7;max-width:650px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:22px 0}.step{background:#fff;border:1px solid var(--line);border-radius:12px;padding:13px}.step b{display:block;color:var(--navy);font-size:12px}.step small{display:block;color:var(--muted);font-size:10px;margin-top:5px}.layout{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(230px,.8fr);gap:17px}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:0 12px 34px #102b3a0c}.card h2{font:800 17px Manrope;color:var(--navy);margin:0 0 6px}.hint{font-size:11px;color:var(--muted);line-height:1.6;margin:0 0 17px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:grid;gap:6px;margin:11px 0}.field.full{grid-column:1/-1}.field label{font-size:10px;font-weight:800;color:var(--navy)}.field input,.field select,.field textarea{width:100%;border:1px solid var(--line);border-radius:9px;padding:12px;background:#fbfcfb;font:12px Arial;color:var(--ink)}.field textarea{min-height:80px;resize:vertical}.checks{display:grid;gap:10px;margin:14px 0}.checks label{display:flex;gap:9px;align-items:flex-start;font-size:11px;line-height:1.5;color:#52666e}.checks input{accent-color:var(--teal);margin-top:2px}.btn{display:inline-block;border:0;border-radius:10px;background:var(--teal);color:white;padding:13px 17px;font-size:12px;font-weight:800;cursor:pointer;text-decoration:none}.btn:hover{background:#0d756c}.btn:disabled{opacity:.55;cursor:not-allowed}.aside{background:linear-gradient(145deg,#102b3a,#174b50);color:white}.aside h2{color:white}.aside p,.aside li{font-size:11px;line-height:1.7;color:#d2e2df}.aside ul{padding-left:18px}.secure{padding:13px;border:1px solid #ffffff25;background:#ffffff0d;border-radius:11px;margin:16px 0}.secure b{display:block;font-size:11px;color:#a5e3d5}.secure span{display:block;font-size:10px;line-height:1.6;color:#d2e2df;margin-top:5px}.verify{margin-top:18px;padding:16px;border-radius:12px;background:#eef7f3;border:1px solid #d7ebe2}.verify strong{font-size:12px;color:var(--navy)}.verify p{font-size:10px;color:var(--muted);line-height:1.6}.verify .btn{width:100%;text-align:center;margin-top:6px}.status{display:none;margin-top:12px;padding:12px;border-radius:9px;background:#fff5e5;color:#875f1c;font-size:11px;line-height:1.5}.status.show{display:block}.fine{font-size:10px;color:var(--muted);line-height:1.6;margin-top:14px}.foot{text-align:center;font-size:10px;color:var(--muted);margin-top:24px}
+@media(max-width:700px){.shell{padding:19px 14px 40px}.steps{grid-template-columns:1fr}.layout{grid-template-columns:1fr}.card{padding:17px}.grid{grid-template-columns:1fr}.field.full{grid-column:auto}.top{margin-bottom:25px}}
+</style>
+</head>
+<body><main class="shell">
+<header class="top"><a class="brand" href="https://mopmatch.com">Mop<em>Matchers</em></a><a href="provider.html">Provider sign in →</a></header>
+<section class="hero"><div class="eyebrow">GROW YOUR CLEANING BUSINESS</div><h1>Become a MopMatchers provider.</h1><p>Create your provider profile, list the cleaning services you offer and choose when and where you work. Every provider must complete identity verification before being approved to accept bookings.</p>
+<div class="steps"><div class="step"><b>01 · Create your account</b><small>Tell us how to contact you and your business.</small></div><div class="step"><b>02 · Verify your identity</b><small>Complete a secure identity check with our verification partner.</small></div><div class="step"><b>03 · Set up your services</b><small>Add pricing, service zones and availability.</small></div></div></section>
+<div class="layout"><section class="card"><h2>Provider application</h2><p class="hint">Start your application below. Fields marked * are required. Submitting this preview will not create an account until the secure account and verification services are connected.</p>
+<form id="applyForm">
+<div class="grid">
+<div class="field"><label for="first">First name *</label><input id="first" autocomplete="given-name" required></div>
+<div class="field"><label for="last">Last name *</label><input id="last" autocomplete="family-name" required></div>
+<div class="field"><label for="email">Email address *</label><input id="email" type="email" autocomplete="email" required></div>
+<div class="field"><label for="phone">Mobile phone *</label><input id="phone" type="tel" autocomplete="tel" required></div>
+<div class="field"><label for="business">Business name</label><input id="business" placeholder="Your business or your name"></div>
+<div class="field"><label for="type">Provider type *</label><select id="type" required><option value="">Choose one</option><option>Independent cleaner</option><option>Cleaning company</option><option>Cleaning team</option></select></div>
+<div class="field"><label for="city">City *</label><input id="city" autocomplete="address-level2" required></div>
+<div class="field"><label for="zip">ZIP code *</label><input id="zip" inputmode="numeric" autocomplete="postal-code" required></div>
+<div class="field full"><label for="services">Services offered *</label><select id="services" required><option value="">Choose your main service</option><option>Standard home cleaning</option><option>Deep cleaning</option><option>Move-in / move-out cleaning</option><option>Recurring cleaning</option><option>Commercial cleaning</option><option>Other / multiple services</option></select></div>
+<div class="field full"><label for="about">Briefly describe your cleaning experience</label><textarea id="about" placeholder="Experience, specialties and what customers can expect"></textarea></div>
+</div>
+<div class="checks"><label><input type="checkbox" required> I confirm the information I provided is accurate. *</label><label><input type="checkbox" required> I agree to the MopMatchers provider terms and privacy notice. *</label><label><input type="checkbox"> I would like to receive product and provider updates by email.</label></div>
+<button class="btn" type="submit">Continue to identity verification →</button>
+<div id="formStatus" class="status" role="status">Application preview only: no account or application was submitted. Connect the account backend before accepting applications.</div>
+</form>
+</section>
+<aside class="card aside"><h2>Identity verification is required.</h2><p>To protect customers and providers, all applicants must verify their identity before becoming an active Standard provider.</p>
+<div class="secure"><b>Secure verification — designed flow</b><span>Applicants will be redirected to a trusted identity-verification provider to verify a government-issued ID and complete a liveness/selfie check where required.</span></div>
+<ul><li>Your ID should be submitted directly to the verification partner, not uploaded to this website form.</li><li>MopMatchers should receive the verification result and reference, not store raw ID images or document numbers.</li><li>Verification status is reviewed before your provider profile can accept bookings.</li></ul>
+<div class="verify"><strong>Identity check</strong><p>Verification partner connection is not configured yet. This button is a preview and does not request or process ID documents.</p><button class="btn" type="button" id="verifyBtn">Start secure ID verification</button><div id="verifyStatus" class="status" role="status">Secure ID verification is not connected yet. No ID has been requested or collected. The live button will open the verification partner's hosted, encrypted flow.</div></div>
+<p class="fine">Standard provider status requires identity verification. Elite recognition has additional performance and background-check requirements. Premier recognition is based on verified professional credentials; required service licenses still apply.</p>
+</aside></div>
+<footer class="foot">MopMatchers · Provider onboarding preview</footer>
+</main>
+<script>
+document.getElementById('applyForm').addEventListener('submit',function(e){e.preventDefault();document.getElementById('formStatus').classList.add('show');});
+document.getElementById('verifyBtn').addEventListener('click',function(){document.getElementById('verifyStatus').classList.add('show');});
+</script></body></html>
