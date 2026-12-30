@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /customer/auth.html
+Disallow: /customer/dashboard.html
+Disallow: /provider/auth.html
+Disallow: /provider/dashboard.html
+
+Sitemap: https://mopmatch.com/sitemap.xml
+Sitemap: https://mopmatchers.com/sitemap.xml
